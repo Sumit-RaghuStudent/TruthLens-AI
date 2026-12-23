@@ -1,0 +1,37 @@
+{
+  "report_id": "28b5d376-296e-4158-9c85-1522ea4088be",
+  "created_at": "2026-12-23T01:30:18.688413+00:00",
+  "filename": "VID-20260830-WA0004.mp4",
+  "media_type": "video",
+  "risk_score": null,
+  "verdict": "INCONCLUSIVE \u2014 MODEL NOT CONNECTED",
+  "confidence": null,
+  "method": "heuristic_demo",
+  "summary": "The file was inspected for basic technical properties. No validated deepfake classifier was run, so this report cannot determine whether the media is authentic or manipulated.",
+  "properties": {
+    "width": 1078,
+    "height": 1920,
+    "fps": 30.0,
+    "frame_count": 1307,
+    "duration_seconds": 43.57,
+    "sampled_frames": 12,
+    "sampled_luminance_range": 172.56
+  },
+  "signals": [
+    {
+      "name": "Frame sampling",
+      "detail": "Read 12 frames across the clip.",
+      "severity": "info"
+    },
+    {
+      "name": "Temporal analysis",
+      "detail": "No trained frame-consistency or face-manipulation model is enabled in this demo.",
+      "severity": "warning"
+    }
+  ],
+  "limitations": [
+    "This MVP does not contain a trained deepfake detection model.",
+    "Metadata absence or unusual technical statistics do not prove manipulation.",
+    "Do not use this result as the sole basis for legal, financial, identity, or safety decisions."
+  ]
+}

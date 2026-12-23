@@ -1,0 +1,39 @@
+{
+  "report_id": "01ce65ad-1ea4-453a-bb83-e9fe0f8bfe5e",
+  "created_at": "2026-12-23T01:17:04.711191+00:00",
+  "filename": "Screenshot (306).png",
+  "media_type": "image",
+  "risk_score": null,
+  "verdict": "INCONCLUSIVE \u2014 MODEL NOT CONNECTED",
+  "confidence": null,
+  "method": "heuristic_demo",
+  "summary": "The file was inspected for basic technical properties. No validated deepfake classifier was run, so this report cannot determine whether the media is authentic or manipulated.",
+  "properties": {
+    "width": 1920,
+    "height": 1200,
+    "format": "PNG",
+    "color_mode": "RGBA",
+    "megapixels": 2.3,
+    "exif_present": false,
+    "exif_fields": [],
+    "mean_luminance": 216.39,
+    "luminance_std": 74.52
+  },
+  "signals": [
+    {
+      "name": "Metadata availability",
+      "detail": "No EXIF metadata found; this is common after social-media processing.",
+      "severity": "info"
+    },
+    {
+      "name": "Image statistics",
+      "detail": "Basic luminance statistics extracted; these are not proof of manipulation.",
+      "severity": "info"
+    }
+  ],
+  "limitations": [
+    "This MVP does not contain a trained deepfake detection model.",
+    "Metadata absence or unusual technical statistics do not prove manipulation.",
+    "Do not use this result as the sole basis for legal, financial, identity, or safety decisions."
+  ]
+}

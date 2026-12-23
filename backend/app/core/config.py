@@ -1,3 +1,4 @@
+from fastapi.middleware.cors import CORSMiddleware
 from pathlib import Path
 import os
 
@@ -12,3 +13,4 @@ ALLOWED_EXTENSIONS = {
     ".mp4", ".mov", ".avi", ".mkv", ".webm",
     ".wav", ".mp3", ".flac", ".ogg", ".m4a"
 }
+

@@ -1,0 +1,39 @@
+{
+  "report_id": "88a95f2a-e505-4b43-a2bb-3d49cc3f5be9",
+  "created_at": "2026-12-22T20:09:01.537463+00:00",
+  "filename": "TruthLens AI Media Intelligence Dashboard.png",
+  "media_type": "image",
+  "risk_score": null,
+  "verdict": "INCONCLUSIVE \u2014 MODEL NOT CONNECTED",
+  "confidence": null,
+  "method": "heuristic_demo",
+  "summary": "The file was inspected for basic technical properties. No validated deepfake classifier was run, so this report cannot determine whether the media is authentic or manipulated.",
+  "properties": {
+    "width": 1672,
+    "height": 941,
+    "format": "PNG",
+    "color_mode": "RGB",
+    "megapixels": 1.57,
+    "exif_present": false,
+    "exif_fields": [],
+    "mean_luminance": 32.21,
+    "luminance_std": 42.39
+  },
+  "signals": [
+    {
+      "name": "Metadata availability",
+      "detail": "No EXIF metadata found; this is common after social-media processing.",
+      "severity": "info"
+    },
+    {
+      "name": "Image statistics",
+      "detail": "Basic luminance statistics extracted; these are not proof of manipulation.",
+      "severity": "info"
+    }
+  ],
+  "limitations": [
+    "This MVP does not contain a trained deepfake detection model.",
+    "Metadata absence or unusual technical statistics do not prove manipulation.",
+    "Do not use this result as the sole basis for legal, financial, identity, or safety decisions."
+  ]
+}

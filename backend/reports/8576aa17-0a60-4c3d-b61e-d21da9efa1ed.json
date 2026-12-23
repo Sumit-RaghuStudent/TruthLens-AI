@@ -1,0 +1,37 @@
+{
+  "report_id": "8576aa17-0a60-4c3d-b61e-d21da9efa1ed",
+  "created_at": "2026-12-23T01:29:17.217141+00:00",
+  "filename": "WhatsApp Video 2026-12-23 at 06.57.10.mp4",
+  "media_type": "video",
+  "risk_score": null,
+  "verdict": "INCONCLUSIVE \u2014 MODEL NOT CONNECTED",
+  "confidence": null,
+  "method": "heuristic_demo",
+  "summary": "The file was inspected for basic technical properties. No validated deepfake classifier was run, so this report cannot determine whether the media is authentic or manipulated.",
+  "properties": {
+    "width": 640,
+    "height": 480,
+    "fps": 25.0,
+    "frame_count": 200,
+    "duration_seconds": 8.0,
+    "sampled_frames": 12,
+    "sampled_luminance_range": 0.52
+  },
+  "signals": [
+    {
+      "name": "Frame sampling",
+      "detail": "Read 12 frames across the clip.",
+      "severity": "info"
+    },
+    {
+      "name": "Temporal analysis",
+      "detail": "No trained frame-consistency or face-manipulation model is enabled in this demo.",
+      "severity": "warning"
+    }
+  ],
+  "limitations": [
+    "This MVP does not contain a trained deepfake detection model.",
+    "Metadata absence or unusual technical statistics do not prove manipulation.",
+    "Do not use this result as the sole basis for legal, financial, identity, or safety decisions."
+  ]
+}
